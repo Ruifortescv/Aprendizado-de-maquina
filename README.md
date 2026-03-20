@@ -33,3 +33,5 @@ Este projeto tem como objetivo demonstrar técnicas de aprendizado de máquina, 
 ```bash
 git clone https://github.com/Ruifortescv/maquina_aprendizado.git
 cd maquina_aprendizado
+python main.py
+
